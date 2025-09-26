@@ -1,0 +1,62 @@
+# Core Framework
+Django==5.2.4
+
+# Form Handling
+django-crispy-forms==2.0
+crispy-bootstrap4  # if you're using bootstrap4 pack
+
+# PDF Generation
+xhtml2pdf
+html5lib
+reportlab
+
+# Admin & Auth
+django-admin-honeypot==1.1.0
+django-allauth==0.54.0
+
+# UI & UX
+django-bootstrap-form==3.4
+django-bootstrap4==0.0.8
+django-widget-tweaks==1.4.8
+django-flatpickr==1.0.1
+
+# Content & Media
+django-ckeditor==6.0.0
+django-cleanup==5.2.0
+django-markdown==0.8.4
+django-storages==1.9.1
+
+# API & GraphQL
+djangorestframework==3.11.0
+djangorestframework-jwt==1.11.0
+django-graphql-jwt==0.1.10
+
+# Utilities & Extensions
+django-environ==0.4.5
+django-extensions==3.1.3
+django-model-utils==4.1.1
+django-filter==1.1.0
+django-timezone-field==4.2.1
+
+# Debugging & Dev Tools
+django-debug-toolbar==1.11
+
+# Optional Features (if used)
+django-cors-headers==2.4.0
+django-paypal==1.0.0
+django-private-chat==0.2.2
+django-hosts==3.0
+django-urlcrypt==0.1.6
+django-request==1.5.4
+django-softdelete==0.9.0
+django-safedelete==0.5.1
+django-haystack==2.8.1
+django-js-asset==1.2.2
+django-tables2==2.0.4
+django-taggit==1.3.0
+django-phonenumber-field==2.2.0
+#django-compressor==2.2  # ⚠️ Avoid rcssmin/rjsmin unless patched
+django-appconf==1.0.2
+django-braces==1.13.0
+django-heroku==0.3.1
+#django-channels==0.7.0  # ⚠️ Very old—consider upgrading if used
